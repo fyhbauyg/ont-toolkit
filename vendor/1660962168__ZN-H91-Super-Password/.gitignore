@@ -1,0 +1,18 @@
+# 忽略 Python 编译文件
+__pycache__/
+*.py[cod]
+
+# 忽略下载的敏感配置文件 (千万不能传)
+config_file.tar.gz
+config_file_downloaded.tar.gz
+
+# 忽略解压的临时文件夹
+extracted_config_tmp/
+
+# 忽略虚拟环境 (如果你有)
+venv/
+.env
+
+# 忽略 IDE 配置文件
+.vscode/
+.idea/

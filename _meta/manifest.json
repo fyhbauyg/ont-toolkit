@@ -1,0 +1,561 @@
+[
+ {
+  "key": "1138523867__china-telecom-ont-super-admin-password",
+  "owner": "1138523867",
+  "repo": "china-telecom-ont-super-admin-password",
+  "url": "https://github.com/1138523867/china-telecom-ont-super-admin-password",
+  "commit": "7804dc755549",
+  "commitDate": "2026-11-19T19:44:25+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   "LICENSE",
+   "README.md",
+   "TEWA-1100G超密获取教程.md",
+   "get_super_password.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 电信天邑 TEWA-1100G 光猫超密获取工具（避坑版） 针对 **天邑 TEWA-1100G（博通版，TY968560CTNW）** 电信光猫的超级管理员密码一键获取工具。 ## ⚠️ 重要：仅适用于博通版 天邑 TEWA-1100 系列有**博通版**和**海思版**两种芯片方案，SU 密码算法不同。 * ✅ 博通版：板卡 `TY968xxx`（如 TY968560CTNW）→ 本工具适用 * ❌ 海思版：板卡 `Hi5682` 等 → 本工具不适用，su 会提权失败 **判断方法**：登录 8080 后台后，F12 在首页源码搜 `BoardId`，看是 `TY968` 还是 `H",
+  "sizeKB": 18
+ },
+ {
+  "key": "1660962168__ZN-H91-Super-Password",
+  "owner": "1660962168",
+  "repo": "ZN-H91-Super-Password",
+  "url": "https://github.com/1660962168/ZN-H91-Super-Password",
+  "commit": "d0ae0a25718b",
+  "commitDate": "2026-09-08T15:22:06+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitignore",
+   "README.md",
+   "main.py",
+   "requirements.txt"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 广西移动ZN-H91光猫获取超级密码一键获取工具 这是一个全自动化的 Python 脚本，用于获取ZN-H91型号光猫的超级管理员密码（TeleAccount）和宽带拨号账号密码（PPPoE）。 ## 🚀 功能特点 * **全流程自动化**：需手动设置普通用户密码，然后运行脚本，即可一键完成从 Web 登录到获取密码的全过程。 * **智能 Telnet 管理**：自动登录 Web 端开启 Telnet 功能，无需手动寻找隐藏页面。 * **无损文件传输**：利用光猫内置的 `od` 命令将配置文件（`config_file.tar.gz`）无损下载到本地，无需光猫具备 `base64` ",
+  "sizeKB": 12
+ },
+ {
+  "key": "AITIAN-GH__CMModemPassword-HG6543C5",
+  "owner": "AITIAN-GH",
+  "repo": "CMModemPassword-HG6543C5",
+  "url": "https://github.com/AITIAN-GH/CMModemPassword-HG6543C5",
+  "commit": "f4bd554742c7",
+  "commitDate": "2025-02-19T13:47:31+08:00",
+  "license": "CC-BY-NC-SA",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitignore",
+   "GetPassword.py",
+   "GetPwd_New_Python.py",
+   "LICENSE",
+   "README.md"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# CMModemPassword-HG6543C5 获取移动光猫 *HG6543C5* 的管理员密码 Get CMModem-HG6543C5 Admin Password <br/> # 步骤 - 1.找到`光猫`背后的 **MAC** 地址并手动去除 '-' ，例如：`00-1A-79-00-00-00 ==> 001A79000000`，得到你的MAC字符串`001A79000000`; - 2.记下`光猫`背后的 **默认终端地址** 格式为`192.168.x.x`，检查是否为 `192.168.1.1`。如果是，下一步；否则，记下你的`默认终端地址`; - 3.脚本第8行 `(s",
+  "sizeKB": 33
+ },
+ {
+  "key": "anbola__h1s3-onu-tool",
+  "owner": "anbola",
+  "repo": "h1s3-onu-tool",
+  "url": "https://github.com/anbola/h1s3-onu-tool",
+  "commit": "0453df66c8fa",
+  "commitDate": "2026-11-26T12:43:58+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md",
+   "VERSIONS.md",
+   "ontkit_cli.py",
+   "ung220z.py",
+   "一键读超密_v1.0.0.bat",
+   "一键读超密_v1.0.0.py",
+   "使用说明.txt",
+   "导出光猫配置.py"
+  ],
+  "dirs": [
+   "models",
+   "ontkit",
+   "runtime",
+   "third_party"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 冬阳光猫工具箱 · 多机型超密读取与配置备份 家庭光猫的超密、宽带账号读取与配置备份工具。双击 `一键读超密_v1.0.0.bat` 即用，换电脑零安装；其他机型走配套脚本。 > **合规前提**：仅限本人或已明确授权的设备。未经授权访问他人网络设备违反《网络安全法》及《刑法》第 285 条。 ## 支持机型（先看这一张表） | 机型 | 支持方式 | 验证状态 | |---|---|---| | 吉比特 **H1s-3 / H2-3**（移动定制，新固件确认码） | `一键读超密_v1.0.0.bat` | ✅ **实机验证** | | **UNG220Z**（九联 / 友华 Union",
+  "sizeKB": 20793
+ },
+ {
+  "key": "Angelysss__G-140W-MD_Optical_modem_hacking",
+  "owner": "Angelysss",
+  "repo": "G-140W-MD_Optical_modem_hacking",
+  "url": "https://github.com/Angelysss/G-140W-MD_Optical_modem_hacking",
+  "commit": "9353693a4def",
+  "commitDate": "2026-08-18T13:44:15+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# G-140W-MD_Optical_modem_hacking 移动诺基亚贝尔 G-140W-MD 光猫破解超级密码和宽带账户密码 # 准备 登录光猫管理页面，转到 `网络->远程管理->Password认证` 记录下 Password，这个密码用于光猫重置后重新获取配置，务必保存好 # telnet 访问和 root 密码 - 拔掉光纤，捅住光猫 Reset 键重置光猫 - 待光猫重启完成后，使用默认超密：用户名 `CMCCAdmin` 密码 `aDm8H%MdA` 登录光猫 - 访问 [http://192.168.1.1/system.cgi?telnet](http://192.1",
+  "sizeKB": 3
+ },
+ {
+  "key": "arronwelch__FiberHome-HG221GS-Decoder",
+  "owner": "arronwelch",
+  "repo": "FiberHome-HG221GS-Decoder",
+  "url": "https://github.com/arronwelch/FiberHome-HG221GS-Decoder",
+  "commit": "9555c97e0661",
+  "commitDate": "2019-03-15T01:19:12+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitignore",
+   "README.md",
+   "fibercat-decoder.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# FiberHome-HG221GS-Decoder a program to decode FiberHome HG221GS FiberCat telecomadmin password 设备类型 EPON 生产厂家 FiberHome 设备型号: HG221GS 硬件版本号: HS.V2.0 软件版本号: E60D1.00MA000 ",
+  "sizeKB": 2
+ },
+ {
+  "key": "cagedbird-org__hg5143f-superpass",
+  "owner": "cagedbird-org",
+  "repo": "hg5143f-superpass",
+  "url": "https://github.com/cagedbird-org/hg5143f-superpass",
+  "commit": "8eb61e946007",
+  "commitDate": "2026-05-27T21:46:02+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitignore",
+   "README.md",
+   "hg5143f-superpass"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# hg5143f-superpass 一键读取宁波移动 HG5143F / 同类中国移动 HG 系列光猫的超级管理员用户名和密码。 > 仅用于你自己拥有或被授权管理的设备。不同地区、运营商、设备型号和固件版本可能不同，不能保证 100% 成功。 ## 相关记录 博客记录： ```text https://cagedbird.cn/2026/05/27/ningbo-mobile-hg5143f-super-password/ ``` ## 来源与致谢 实现流程整理自： - https://www.bilibili.com/opus/748434378355376185 原文采用 CC BY-",
+  "sizeKB": 12
+ },
+ {
+  "key": "CoiiChan__cmcc-ont-password-tool",
+  "owner": "CoiiChan",
+  "repo": "cmcc-ont-password-tool",
+  "url": "https://github.com/CoiiChan/cmcc-ont-password-tool",
+  "commit": "563d62064b01",
+  "commitDate": "2026-06-11T10:57:10+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "GetCMCCPassword.cs",
+   "GetCMCCPassword_v1.2.exe",
+   "README.md",
+   "get_cmcc_password.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 中国移动光猫密码提取工具 一键获取中国移动九联（Unionman）系列光猫的超级管理员密码和宽带 PPPoE 拨号密码。 ## 适用型号 - UNG133H - UNG853H - UNG153H - 其他采用 Unionman 固件的中国移动光猫（理论兼容） ## 原理 中国移动光猫固件在 `/config/workb/backup_lastgood.xml` 中明文存储了最后一次正确的配置文件，包含： - `aucTeleAccountName` / `aucTeleAccountPassword` — 超级管理员账号密码（用于改桥接） - `aucUsername` / `aucPa",
+  "sizeKB": 25
+ },
+ {
+  "key": "Criogaid__CMModemPasswordRetrieval",
+  "owner": "Criogaid",
+  "repo": "CMModemPasswordRetrieval",
+  "url": "https://github.com/Criogaid/CMModemPasswordRetrieval",
+  "commit": "0c84ad5ce44c",
+  "commitDate": "2026-10-15T12:17:10-03:00",
+  "license": "CC-BY-NC-SA",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitignore",
+   "LICENSE",
+   "README.md",
+   "main.py",
+   "requirements.txt"
+  ],
+  "dirs": [
+   "assets",
+   "docs",
+   "tests"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# CMModemPasswordRetrieval 这是一个用于获取中国移动光猫超级管理员账户 `CMCCAdmin` 密码的 Windows 命令行工具。项目适用于部分 HG 系列光猫，已在 HG6821M 和 HG6042A1 上测试。 仅可在自己拥有或已获授权管理的设备上使用本工具。 感谢 [marcos1](https://github.com/Criogaid/CMModemPasswordRetrieval/pull/3) 完善了获取方式，并且已于HG6042A1上进行了测试。 **原作者：** [布束砥信](https://space.bilibili.com/52136161",
+  "sizeKB": 103
+ },
+ {
+  "key": "Guyungy__cmcc-ont-admin-password",
+  "owner": "Guyungy",
+  "repo": "cmcc-ont-admin-password",
+  "url": "https://github.com/Guyungy/cmcc-ont-admin-password",
+  "commit": "b51b613e0cdf",
+  "commitDate": "2026-09-12T11:01:46+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitignore",
+   "LICENSE",
+   "README.md",
+   "SKILL.md"
+  ],
+  "dirs": [
+   "scripts"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# CMCC ONT Admin Password Extractor 提取**中国移动光猫**（智能家庭网关 / XG-PON ONU）超级管理员账号密码的自动化工具。 普通 `user` 账号无法修改拨号方式、桥接、端口映射、远程管理等关键配置，只有超级管理员（`CMCCAdmin`）才有权限。运营商通常不告知该密码，本工具通过读取光猫本地配置文件把它取回来——**适用于你自己的设备**。 ## 支持设备 | 项目 | 说明 | |---|---| | 运营商 | 中国移动（CMCC） | | 平台 | webcmcc 管理界面（unionman 等代工平台） | | 已验证型号 | `U",
+  "sizeKB": 42
+ },
+ {
+  "key": "gxxk-dev__telecomadmin_for_HG5143F-ONU",
+  "owner": "gxxk-dev",
+  "repo": "telecomadmin_for_HG5143F-ONU",
+  "url": "https://github.com/gxxk-dev/telecomadmin_for_HG5143F-ONU",
+  "commit": "7dd9aff55dcf",
+  "commitDate": "2026-07-03T01:28:24+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitignore",
+   ".python-version",
+   "LICENSE",
+   "README.md",
+   "main.py",
+   "pyproject.toml"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# telecomadmin_for_HG5143F-ONU 用于 搭载电信官方V4固件的 型号为HG5143F(ONU)的天翼光猫 的 超级密码获取工具 > 如果本项目帮到了你 那么请点亮右上角免费的Star吧 plz~ - 2026-07-03 更新：沟槽的烽火居然发patch静默更新，把 telnet 开启渠道堵上了，遂拆机逆向，似乎挖出了隐藏的调试工具，有时间的话我会再做一版关于 `fh_tool` 的完整分析，如果你很急的话给我发电邮也可以，看到了就会回 # How2Use ## 从 PyPI 直接运行 发布后无需手动安装，直接运行： ```bash uvx telecomadmin",
+  "sizeKB": 47
+ },
+ {
+  "key": "Hooliby__telecomadmin",
+  "owner": "Hooliby",
+  "repo": "telecomadmin",
+  "url": "https://github.com/Hooliby/telecomadmin",
+  "commit": "52a395fc84e1",
+  "commitDate": "2023-06-03T16:00:36+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md",
+   "telecomadmin.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# telecomadmin ",
+  "sizeKB": 1
+ },
+ {
+  "key": "Hut-hzf__ung220z-tool",
+  "owner": "Hut-hzf",
+  "repo": "ung220z-tool",
+  "url": "https://github.com/Hut-hzf/ung220z-tool",
+  "commit": "b32bdbdc9058",
+  "commitDate": "2026-11-29T15:19:48+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitignore",
+   "LICENSE",
+   "README.md",
+   "ung220z.py",
+   "ung953h1.py"
+  ],
+  "dirs": [
+   "dist",
+   "models",
+   "ontkit",
+   "tests"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# ung220z-tool 光猫（ONT）凭据自查工具箱：**UNG220Z 一键提取**，另含多厂商适配包 `ontkit` （中兴 / 烽火 / 华为 / 九联），以及固件指纹识别与分家族排障建议。 支持机型与验证状态见 [机型兼容性](#机型兼容性)，其中只有 UNG220Z 经过真机验证。 > ⚠️ 仅用于**你自己的设备**，用于找回自己忘记的管理密码、迁移宽带配置或安全自查。 > 未经授权对他人设备使用属于违法行为，作者不承担任何责任。 ## 背景 这类光猫的 Web 管理页基于 `.gch` CGI 框架，登录口令由 TR-069 定期轮换，普通用户拿到的密码往往几天就失效。本",
+  "sizeKB": 146
+ },
+ {
+  "key": "invinciberry__tewa-modem-extractor",
+  "owner": "invinciberry",
+  "repo": "tewa-modem-extractor",
+  "url": "https://github.com/invinciberry/tewa-modem-extractor",
+  "commit": "d6d56405ea77",
+  "commitDate": "2026-05-28T23:03:43-04:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md",
+   "generate_a1.py",
+   "modem_extract.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# TEWA Modem Telecomadmin Extractor · 天翼宽带光猫密码提取工具 [English](#english) · [中文](#中文) --- ## English Automates extraction of the `telecomadmin` password from TEWA modems issued by China Telecom (天翼宽带). ### What it does China Telecom TEWA modems have a hidden `telecomadmin` superuser account that is not",
+  "sizeKB": 18
+ },
+ {
+  "key": "js-shi__E-140W-P_TelecomAdmin",
+  "owner": "js-shi",
+  "repo": "E-140W-P_TelecomAdmin",
+  "url": "https://github.com/js-shi/E-140W-P_TelecomAdmin",
+  "commit": "1f62b0fb5c64",
+  "commitDate": "2019-04-12T01:38:55+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitignore",
+   "Cargo.toml"
+  ],
+  "dirs": [
+   "src"
+  ],
+  "readme": "",
+  "readmeHead": "",
+  "sizeKB": 2
+ },
+ {
+  "key": "js-shi__E-140W-P_TelecomAdmin_Rel",
+  "owner": "js-shi",
+  "repo": "E-140W-P_TelecomAdmin_Rel",
+  "url": "https://github.com/js-shi/E-140W-P_TelecomAdmin_Rel",
+  "commit": "f87533fc7111",
+  "commitDate": "2024-02-08T14:24:37+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md",
+   "e_140w_p_passwd.exe"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# E-140W-P_TelecomAdmin_Rel Tool to acquire telecomadmin password for E-140W-P modem. Repo for release and issue tracking. Tested device:<br> E-140W-P<br> HW version: E140WV1B1<br> SW version: ASB_E140WV1.2S<br> The source code of this small tool is now hosted at https://github.com/js-shi/E-140W-P_T",
+  "sizeKB": 3228
+ },
+ {
+  "key": "kenzok8__openwrt-ung220z",
+  "owner": "kenzok8",
+  "repo": "openwrt-ung220z",
+  "url": "https://github.com/kenzok8/openwrt-ung220z",
+  "commit": "2ee663136991",
+  "commitDate": "2026-11-28T20:28:26+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitignore",
+   "LICENSE",
+   "README.md"
+  ],
+  "dirs": [
+   "luci-app-ung220z",
+   "scripts",
+   "ung220z-tool"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# openwrt-ung220z UNG220Z 光猫凭据提取的 OpenWrt 插件。基于上游 [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)（MIT，vendored commit `4eb1b1f7`，2026-11-22），只做一件事：在 LuCI 里点一下，拿到**你自己光猫**的 Web 超管、Telnet、PPPoE 宽带和 WiFi 密码。 > 仅用于你自己的设备：找回忘记的管理密码、迁移宽带配置、安全自查。未经授权对他人设备使用属于违法行为。 ## 包含两个包 | 包 | 说明 | |---|-",
+  "sizeKB": 93
+ },
+ {
+  "key": "liweisi07__ont-super-password",
+  "owner": "liweisi07",
+  "repo": "ont-super-password",
+  "url": "https://github.com/liweisi07/ont-super-password",
+  "commit": "5be955c7a46b",
+  "commitDate": "2026-12-02T14:39:02+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md",
+   "ont_unlock.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 光猫超级密码合集提取脚本 一个脚本，自动识别光猫型号，按对应路子取 telnet 密码和超级管理员密码。 **仅用于你自己的光猫。** ## 能认哪些 | 品牌 | 用的路子 | |---|---| | 华为（HG8245、HN8145X6 等） | `baseinfoset.cgi` 解 ASCII 码；telnet `root/admin` 进 shell，grep `hw_ctree.xml`；默认超密 `telecomadmin / nE7jA%5m` | | 中兴（F600、F660、F650 等） | telnet `root/Zte521`，`sendcmd 1 DB p U",
+  "sizeKB": 33
+ },
+ {
+  "key": "LXGMAX__telecomadmin",
+  "owner": "LXGMAX",
+  "repo": "telecomadmin",
+  "url": "https://github.com/LXGMAX/telecomadmin",
+  "commit": "4e9a8cee4eeb",
+  "commitDate": "2022-10-10T10:02:08+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   "LICENSE",
+   "README.md"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 电信宽带送的光猫进阶玩法，修改配置表，开启相关功能。 ## 新光猫已经不适合本文操作。 自从上回搞定了光猫管理员权限，获得整个设备的控制权，网络世界仿佛豁然开朗， 深入了解一番，发现中兴光猫的系统还是非常有趣的，它是一个嵌入式Linux系统，文件系统/结构根据光猫运行环境定制而来， 既然这样，我们就可以用强大的命令行来控制光猫来做我们需要的事情。 上回已经讲到了如何获取root控制权，此文不再赘述。在命令开始前我们需要知道中兴光猫控制表的命令语法： ```shell sendcmd 1 DB all //列出所有表名 sendcmd 1 DB p 表名 //显示某个表的详细信息 sendc",
+  "sizeKB": 47
+ },
+ {
+  "key": "nu11plex__TelecomAdmin",
+  "owner": "nu11plex",
+  "repo": "TelecomAdmin",
+  "url": "https://github.com/nu11plex/TelecomAdmin",
+  "commit": "9cd6a82966ad",
+  "commitDate": "2024-11-30T09:41:45+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "TAPasswd.py"
+  ],
+  "dirs": [],
+  "readme": "",
+  "readmeHead": "",
+  "sizeKB": 1
+ },
+ {
+  "key": "nu1lkali__fhAdmin",
+  "owner": "nu1lkali",
+  "repo": "fhAdmin",
+  "url": "https://github.com/nu1lkali/fhAdmin",
+  "commit": "f2bdd5cb2614",
+  "commitDate": "2025-03-16T17:52:58+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md",
+   "fh.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 烽火光猫超密获取工具 这是一个Python脚本，旨在通过Telnet从烽火光猫设备中获取管理员用户名和密码。该脚本首先尝试通过HTTP请求激活目标设备上的Telnet服务，然后使用Telnet连接到设备并发送命令以检索管理凭据。仅自有设备测试有效。 ## 工作原理 1. **输入验证**：脚本首先检查用户提供的IP地址和MAC地址格式是否正确。 2. **激活Telnet服务**：通过向设备的特定URL（例如`http://<ip>/cgi-bin/telnetenable.cgi?telnetenable=1&key=<mac>`）发送HTTP GET请求来激活Telnet服务。 3. ",
+  "sizeKB": 4
+ },
+ {
+  "key": "PTCRY233__HG6143D1_KEY",
+  "owner": "PTCRY233",
+  "repo": "HG6143D1_KEY",
+  "url": "https://github.com/PTCRY233/HG6143D1_KEY",
+  "commit": "ef17de960a06",
+  "commitDate": "2025-07-08T10:35:03+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# HG6143D1_KEY ## 一键获取中国电信烽火光猫hg6143d1超级管理员密码脚本 + 输入```wget --no-check-certificate \"https://github.com/ptcry233/hg6143d1_key/releases/latest/download/key_detector.sh\" && chmod +x key_detector.sh && bash key_detector.sh```到终端运行即可 ### 提示： + 推荐使用基于debian的电脑运行此脚本！条件实在不允许，可以用termux运行（安装了容器，怎么安装自行百度） ",
+  "sizeKB": 0
+ },
+ {
+  "key": "qinglvsuan__TEWA-Config-Decryptor",
+  "owner": "qinglvsuan",
+  "repo": "TEWA-Config-Decryptor",
+  "url": "https://github.com/qinglvsuan/TEWA-Config-Decryptor",
+  "commit": "43e8c6a32728",
+  "commitDate": "2026-07-09T21:48:58+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitignore",
+   "README.md",
+   "requirements.txt",
+   "tewa_decrypt.py"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "> **本工具基于 Vibe Coding 辅助创作完成** # TEWA 光猫配置文件解密工具 (仅测试了电信TEWA-1102G) 一个用于解密中国电信天翼网关 TEWA 系列光猫（如 TEWA-1102G）`db_user_cfg.xml` 配置文件的 Python 脚本。 ## 背景说明 目前市面上常见的中兴光猫配置解密工具（如 `zte-config-utility`）往往无法解密较新的 TEWA 设备。这是因为其固件采用了一种独特的**双重嵌套混淆技术**： 1. **外层伪装**：文件头部伪装成标准的中兴 \"Type 0\" 格式（通常代表明文 Zlib 压缩），但实际的数据部分却",
+  "sizeKB": 6
+ },
+ {
+  "key": "QingNetwork__FuckingHuaweiHG8321R",
+  "owner": "QingNetwork",
+  "repo": "FuckingHuaweiHG8321R",
+  "url": "https://github.com/QingNetwork/FuckingHuaweiHG8321R",
+  "commit": "7476dd127037",
+  "commitDate": "2024-01-26T01:40:21+08:00",
+  "license": "CC-BY-NC-SA",
+  "licenseFile": "LICENSE",
+  "files": [
+   "LICENSE",
+   "LICENSE_CN",
+   "README.md",
+   "enable-telnet.md",
+   "get-cfg.md",
+   "huawei华为二次密码破解工具S1S2语音全鉴密码等.exe",
+   "recovery-huawei-ui.md",
+   "shell几个常用命令(telnet 命令).md"
+  ],
+  "dirs": [
+   "img",
+   "一键查询超密-必须在英文键盘下使用",
+   "华为ONT维修使能工具V5"
+  ],
+  "readme": "README.md",
+  "readmeHead": "![](img/cover.png) # Fucking Huawei HG8321R 通过**使能**破解华为HG8321R光猫打开Telnet突破超管限制。 本项目现已开启[Discussions](https://github.com/QingNetwork/FuckingHuaweiHG8321R/discussions)，您可以前往讨论关于HG8321R的话题或寻求帮助。 ## 有关协议 **本教程以及其包含的固件、工具所有人可免费下载，完全开源，开源协议遵照 [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-s",
+  "sizeKB": 13774
+ },
+ {
+  "key": "qiudz__zte-f7015tv3-telnet-solidify",
+  "owner": "qiudz",
+  "repo": "zte-f7015tv3-telnet-solidify",
+  "url": "https://github.com/qiudz/zte-f7015tv3-telnet-solidify",
+  "commit": "faa730f3407c",
+  "commitDate": "2026-10-30T16:04:56+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitattributes",
+   ".gitignore",
+   "LICENSE",
+   "README.md",
+   "requirements.txt"
+  ],
+  "dirs": [
+   "docs",
+   "scripts"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 中兴天翼光猫 ZXHN F7015TV3 (`V4.3.0P1T1`) Telnet 永久固化教程与 `webFac v3` 一键工具 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Device](https://img.shields.io/badge/Device-ZTE%20ZXHN%20F7015TV3-0072CE)](#1-适用型号与背景) [![Protocol](https://img.shields.io/badge/Protocol-webFac%20v3",
+  "sizeKB": 57
+ },
+ {
+  "key": "wuben007__hx5-9hLite",
+  "owner": "wuben007",
+  "repo": "hx5-9hLite",
+  "url": "https://github.com/wuben007/hx5-9hLite",
+  "commit": "cdcb2b3ef237",
+  "commitDate": "2024-07-03T18:00:29+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# hx5-9hLite ### 移动光猫hx5-9hLite 获取超级密码 1. 开启telnet curl --location --request POST 'http://192.168.1.1/boaform/set_telenet_enabled_mod.cgi' \\ --header 'Content-Type: application/x-www-form-urlencoded' \\ --data-urlencode 'mode_name=/boaform/set_telenet_enabled_mod' \\ --data-urlencode 'nonedata=0.86816",
+  "sizeKB": 0
+ },
+ {
+  "key": "xiaozhuai__telecomadmin-superman",
+  "owner": "xiaozhuai",
+  "repo": "telecomadmin-superman",
+  "url": "https://github.com/xiaozhuai/telecomadmin-superman",
+  "commit": "d6505d275435",
+  "commitDate": "2024-04-01T19:59:39+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitignore",
+   "Makefile",
+   "README.md",
+   "go.mod",
+   "go.sum",
+   "main.go"
+  ],
+  "dirs": [
+   "exp"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 由于某些原因，此项目已归档，且不再维护更新。 # telecomadmin-superman 获取电信光猫超级密码与配置文件，方便改桥接模式 如果你觉得有用的话，不要吝惜你的star，右上角点star是免费的哦~ ## 使用方法 直接运行即可，如果光猫地址不是`192.168.1.1`，比如是`192.168.10.1`，则添加启动参数`-host 192.168.10.1` ## 支持列表 <table> <tr> <th>品牌</th> <th>型号</th> <th>硬件版本</th> <th>软件版本</th> <th>支持</th> <th>编码</th> <th>测试</th>",
+  "sizeKB": 12
+ }
+]

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+ung220z_*.log
+onu_backup/
+*.tar.gz
+node_modules/
+.venv/
+CMCCModelConfig.json

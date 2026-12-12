@@ -1,0 +1,15 @@
+# 备份镜像、运行日志与敏感文件 (严禁提交光猫分区备份!)
+*.bin
+*.img
+onu_backup/
+mtd_backup/
+固化结果.txt
+*.log
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
