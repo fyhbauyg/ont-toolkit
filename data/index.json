@@ -13,440 +13,28 @@
  },
  "tools": [
   {
-   "key": "Hut-hzf__ung220z-tool",
-   "family": [
-    "zte",
-    "fiberhome",
-    "huawei",
-    "unionman"
-   ],
-   "models": [
-    "UNG220Z",
-    "UNG953h1-S",
-    "HG6042A1",
-    "GM232",
-    "UNP720Z",
-    "ZXHN F7615UV3b",
-    "ZXHN F673AV9a",
-    "ZXHN F650",
-    "ZXHN G7611V2",
-    "GS3202",
-    "HG6543C1",
-    "UNG953H-S",
-    "DT741-csf",
-    "SG631V",
-    "SK-D740L"
-   ],
-   "status": "verified",
-   "verifiedModels": [
-    "UNG220Z"
-   ],
-   "lang": "Python",
-   "license": "MIT",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "{py}",
-     "ung220z.py"
-    ]
-   },
-   "extra": [
-    {
-     "label": "家族指纹探测",
-     "cmd": [
-      "{py}",
-      "-m",
-      "ontkit",
-      "probe",
-      "-H",
-      "192.168.1.1"
-     ]
-    },
-    {
-     "label": "中兴 webFac 工厂模式",
-     "cmd": [
-      "{py}",
-      "-m",
-      "ontkit",
-      "zte",
-      "-H",
-      "192.168.1.1",
-      "-p",
-      "8080"
-     ]
-    },
-    {
-     "label": "烽火 MAC 开 telnet",
-     "cmd": [
-      "{py}",
-      "-m",
-      "ontkit",
-      "fiberhome",
-      "-H",
-      "192.168.1.1",
-      "-m",
-      "AA:BB:CC:DD:EE:FF"
-     ]
-    }
-   ],
-   "notes": "全仓覆盖最广：家族指纹识别 + 4 引擎 + 15 个型号入口；但只有 UNG220Z 为作者真机验证，其余为社区案例或未验证。"
-  },
-  {
-   "key": "Criogaid__CMModemPasswordRetrieval",
-   "family": [
-    "fiberhome"
-   ],
-   "models": [
-    "HG6821M",
-    "HG6042A1"
-   ],
-   "status": "verified",
-   "verifiedModels": [
-    "HG6821M",
-    "HG6042A1"
-   ],
-   "lang": "Python",
-   "license": "CC-BY-NC-SA",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "{py}",
-     "main.py"
-    ]
-   },
-   "needs": "telnetlib（Python 3.13 装 telnetlib3）",
-   "notes": "单机型做得最深：factory.conf → cfg_cmd → 工厂 CLI 三路径回退，带 unittest/pytest 用例与 docs 手动教程。"
-  },
-  {
-   "key": "QingNetwork__FuckingHuaweiHG8321R",
-   "family": [
-    "huawei"
-   ],
-   "models": [
-    "HG8321R"
-   ],
-   "status": "verified",
-   "verifiedModels": [
-    "HG8321R"
-   ],
-   "lang": "Batch/EXE",
-   "license": "CC-BY-NC-SA",
-   "entry": {
-    "cwd": "一键查询超密-必须在英文键盘下使用",
-    "cmd": [
-     "cmd",
-     "/c",
-     "一键查询超密.bat"
-    ]
-   },
-   "notes": "华为「使能」路线：含维修使能工具 V5 与固件；必须英文键盘布局，含 shell 命令手册。"
-  },
-  {
-   "key": "xiaozhuai__telecomadmin-superman",
-   "family": [
-    "alcl"
-   ],
-   "models": [
-    "E-140W-P"
-   ],
-   "status": "verified",
-   "verifiedModels": [
-    "E-140W-P"
-   ],
-   "lang": "Go",
-   "license": "NO-LICENSE",
-   "archived": true,
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "go",
-     "run",
-     ".",
-     "-host",
-     "192.168.1.1"
-    ]
-   },
-   "needs": "Go 工具链",
-   "notes": "已归档停维护；支持表只有 E-140W-P 一个 Yes。265 star 是老项目的存量，不代表覆盖。"
-  },
-  {
-   "key": "js-shi__E-140W-P_TelecomAdmin_Rel",
-   "family": [
-    "alcl"
-   ],
-   "models": [
-    "E-140W-P"
-   ],
-   "status": "verified",
-   "verifiedModels": [
-    "E-140W-P"
-   ],
-   "lang": "EXE",
-   "license": "NO-LICENSE",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "e_140w_p_passwd.exe"
-    ]
-   },
-   "notes": "发布仓，直接给 exe；对应源码仓见 js-shi__E-140W-P_TelecomAdmin。"
-  },
-  {
-   "key": "js-shi__E-140W-P_TelecomAdmin",
-   "family": [
-    "alcl"
-   ],
-   "models": [
-    "E-140W-P"
-   ],
-   "status": "unverified",
-   "lang": "Rust",
-   "license": "NO-LICENSE",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "cargo",
-     "run"
-    ]
-   },
-   "needs": "Rust 工具链",
-   "notes": "Rust 源码版，无 README；与 Rel 仓配套。"
-  },
-  {
-   "key": "nu11plex__TelecomAdmin",
-   "family": [
-    "zte"
-   ],
-   "models": [
-    "telecomadmin 通用"
-   ],
-   "status": "unverified",
-   "lang": "Python",
-   "license": "NO-LICENSE",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "{py}",
-     "TAPasswd.py"
-    ]
-   },
-   "notes": "无 README 的单文件脚本，靠交互输入；当作参考实现用。"
-  },
-  {
-   "key": "invinciberry__tewa-modem-extractor",
+   "key": "1138523867__china-telecom-ont-super-admin-password",
    "family": [
     "tewa"
    ],
    "models": [
-    "TEWA 系列"
-   ],
-   "status": "reported",
-   "lang": "Python",
-   "license": "NO-LICENSE",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "{py}",
-     "modem_extract.py"
-    ]
-   },
-   "notes": "天翼 TEWA 系列 telecomadmin 提取；附 generate_a1.py 生成算法。"
-  },
-  {
-   "key": "qiudz__zte-f7015tv3-telnet-solidify",
-   "family": [
-    "zte"
-   ],
-   "models": [
-    "ZXHN F7015TV3"
-   ],
-   "status": "verified",
-   "verifiedModels": [
-    "ZXHN F7015TV3 V4.3.0P1T1"
-   ],
-   "lang": "Python",
-   "license": "MIT",
-   "entry": {
-    "cwd": "scripts",
-    "cmd": [
-     "{py}",
-     "auto_solidify_offline.py",
-     "-H",
-     "192.168.1.1"
-    ]
-   },
-   "extra": [
-    {
-     "label": "全分区 TFTP 备份",
-     "cmd": [
-      "{py}",
-      "backup_mtd_all.py",
-      "-H",
-      "192.168.1.1"
-     ]
-    },
-    {
-     "label": "本地 TFTP 服务端",
-     "cmd": [
-      "{py}",
-      "tftp_server.py"
-     ]
-    },
-    {
-     "label": "webFac v3 工厂模式",
-     "cmd": [
-      "{py}",
-      "zte_webfac_v3.py",
-      "-H",
-      "192.168.1.1",
-      "-P",
-      "8080"
-     ]
-    }
-   ],
-   "notes": "中兴 telnet 永久固化 + 全分区备份 + sendcmd 运维手册，V4.3.0P1T1 实测。"
-  },
-  {
-   "key": "PTCRY233__HG6143D1_KEY",
-   "family": [
-    "fiberhome"
-   ],
-   "models": [
-    "HG6143D1"
-   ],
-   "status": "reported",
-   "lang": "Shell",
-   "license": "NO-LICENSE",
-   "entry": null,
-   "notes": "仓库只有 README，脚本走 releases 下载：key_detector.sh。电信烽火一键超密。"
-  },
-  {
-   "key": "gxxk-dev__telecomadmin_for_HG5143F-ONU",
-   "family": [
-    "fiberhome"
-   ],
-   "models": [
-    "HG5143F（电信 V4 固件）"
-   ],
-   "status": "verified",
-   "lang": "Python",
-   "license": "MIT",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "{py}",
-     "main.py"
-    ]
-   },
-   "needs": "pyproject 依赖：见 pyproject.toml",
-   "notes": "针对 telnetenable.cgi 被 patch 掉的 V4 固件；作者后续拆机分析了 fh_tool。"
-  },
-  {
-   "key": "wuben007__hx5-9hLite",
-   "family": [
-    "unionman"
-   ],
-   "models": [
-    "HX5-9hLite（移动）"
-   ],
-   "status": "reported",
-   "lang": "curl",
-   "license": "NO-LICENSE",
-   "entry": null,
-   "notes": "只有 README：boaform/set_telenet_enabled_mod.cgi 开 telnet 的 curl 步骤。"
-  },
-  {
-   "key": "nu1lkali__fhAdmin",
-   "family": [
-    "fiberhome"
-   ],
-   "models": [
-    "烽火通用"
-   ],
-   "status": "reported",
-   "lang": "Python",
-   "license": "NO-LICENSE",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "{py}",
-     "fh.py"
-    ]
-   },
-   "notes": "HTTP 激活 telnet → telnet 取管理员凭据，需 IP + MAC。"
-  },
-  {
-   "key": "Guyungy__cmcc-ont-admin-password",
-   "family": [
-    "unionman"
-   ],
-   "models": [
-    "移动智能网关 / XG-PON ONU"
+    "TEWA-1100G（博通 TY968xxx）"
    ],
    "status": "reported",
    "lang": "Python",
    "license": "MIT",
    "entry": {
-    "cwd": "scripts",
-    "cmd": [
-     "{py}",
-     "telnet_get_admin.py"
-    ]
-   },
-   "extra": [
-    {
-     "label": "交互式跑一遍",
-     "cmd": [
-      "{py}",
-      "telnet_run.py"
-     ]
-    }
-   ],
-   "notes": "纯标准库手写 telnet 协议，读本地配置文件取 CMCCAdmin；带 SKILL.md。"
-  },
-  {
-   "key": "CoiiChan__cmcc-ont-password-tool",
-   "family": [
-    "unionman"
-   ],
-   "models": [
-    "UNG133H",
-    "UNG853H",
-    "UNG153H"
-   ],
-   "status": "reported",
-   "lang": "Python/C#",
-   "license": "NO-LICENSE",
-   "entry": {
     "cwd": ".",
     "cmd": [
      "{py}",
-     "get_cmcc_password.py"
+     "get_super_password.py",
+     "-m",
+     "AA:BB:CC:DD:EE:FF",
+     "-p",
+     "贴纸密码"
     ]
    },
-   "extra": [
-    {
-     "label": "预编译 exe",
-     "cmd": [
-      "GetCMCCPassword_v1.2.exe"
-     ]
-    }
-   ],
-   "notes": "读 /config/workb/backup_lastgood.xml 明文配置，超密 + PPPoE 一起给。"
-  },
-  {
-   "key": "Angelysss__G-140W-MD_Optical_modem_hacking",
-   "family": [
-    "alcl"
-   ],
-   "models": [
-    "G-140W-MD（移动诺基亚贝尔）"
-   ],
-   "status": "reported",
-   "lang": "Docs",
-   "license": "NO-LICENSE",
-   "entry": null,
-   "notes": "纯文档：拔光纤 → Reset → 默认超密 → telnet root → 取宽带账号。"
+   "notes": "只适用博通版；海思版（Hi5682）算法不同，脚本会拒跑。附避坑教程 md。"
   },
   {
    "key": "1660962168__ZN-H91-Super-Password",
@@ -468,6 +56,37 @@
    },
    "needs": "requirements.txt",
    "notes": "全自动：Web 登录 → 开 telnet → 取 TeleAccount 与 PPPoE。"
+  },
+  {
+   "key": "A11waysY0U__zte_modem_scripts",
+   "family": [
+    "zte"
+   ],
+   "models": [
+    "中兴 ONU/ONT 通用"
+   ],
+   "status": "reported",
+   "lang": "Python",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "enable_permanent_telnet.py",
+     "--host",
+     "192.168.1.1"
+    ]
+   },
+   "extra": [
+    {
+     "label": "配置解密",
+     "cmd": [
+      "{py}",
+      "zte_patrina_decrypt.py"
+     ]
+    }
+   ],
+   "notes": "走中兴工厂模式协议自动取临时 Telnet 凭据，登录 root/Zte521 后固化；另一个脚本解 db_user_cfg。"
   },
   {
    "key": "AITIAN-GH__CMModemPassword-HG6543C5",
@@ -552,6 +171,20 @@
    "notes": "内置便携 Python 运行时，换电脑零安装；v1.0.0 起默认不导出配置。"
   },
   {
+   "key": "Angelysss__G-140W-MD_Optical_modem_hacking",
+   "family": [
+    "alcl"
+   ],
+   "models": [
+    "G-140W-MD（移动诺基亚贝尔）"
+   ],
+   "status": "reported",
+   "lang": "Docs",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "纯文档：拔光纤 → Reset → 默认超密 → telnet root → 取宽带账号。"
+  },
+  {
    "key": "arronwelch__FiberHome-HG221GS-Decoder",
    "family": [
     "fiberhome"
@@ -572,36 +205,280 @@
    "notes": "2019 年的老解码器，算 FiberCat telecomadmin 出厂口令，作为算法参考。"
   },
   {
-   "key": "1138523867__china-telecom-ont-super-admin-password",
+   "key": "cagedbird-org__hg5143f-superpass",
    "family": [
-    "tewa"
+    "unionman"
    ],
    "models": [
-    "TEWA-1100G（博通 TY968xxx）"
+    "HG5143F（宁波移动）"
    ],
    "status": "reported",
+   "lang": "Binary",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "hg5143f-superpass"
+    ]
+   },
+   "notes": "单文件可执行；Fh@+MAC 后 6 位，`load_cli factory` 在部分固件被拒时走 show 命令路径。"
+  },
+  {
+   "key": "CoiiChan__cmcc-ont-password-tool",
+   "family": [
+    "unionman"
+   ],
+   "models": [
+    "UNG133H",
+    "UNG853H",
+    "UNG153H"
+   ],
+   "status": "reported",
+   "lang": "Python/C#",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "get_cmcc_password.py"
+    ]
+   },
+   "extra": [
+    {
+     "label": "预编译 exe",
+     "cmd": [
+      "GetCMCCPassword_v1.2.exe"
+     ]
+    }
+   ],
+   "notes": "读 /config/workb/backup_lastgood.xml 明文配置，超密 + PPPoE 一起给。"
+  },
+  {
+   "key": "Criogaid__CMModemPasswordRetrieval",
+   "family": [
+    "fiberhome"
+   ],
+   "models": [
+    "HG6821M",
+    "HG6042A1"
+   ],
+   "status": "verified",
+   "verifiedModels": [
+    "HG6821M",
+    "HG6042A1"
+   ],
+   "lang": "Python",
+   "license": "CC-BY-NC-SA",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "main.py"
+    ]
+   },
+   "needs": "telnetlib（Python 3.13 装 telnetlib3）",
+   "notes": "单机型做得最深：factory.conf → cfg_cmd → 工厂 CLI 三路径回退，带 unittest/pytest 用例与 docs 手动教程。"
+  },
+  {
+   "key": "dellzou__FH_HG6145D_Flashing_Software_and_Tutorial",
+   "family": [
+    "fiberhome"
+   ],
+   "models": [
+    "HG6145D",
+    "HG6145D1"
+   ],
+   "status": "reported",
+   "lang": "EXE",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "一条 GET 拼 MAC 开 Telnet → 工厂模式取超密 → 改省份；工具为内部 exe。"
+  },
+  {
+   "key": "dellzou__Huawei_H1s3_H2-3_Flashing_Software_and_Tutorial",
+   "family": [
+    "unionman"
+   ],
+   "models": [
+    "H1s-3",
+    "H2-3"
+   ],
+   "status": "reported",
+   "lang": "Tools/Configs",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "吉比特/九联 H1s-3、H2-3：开 Telnet 四条路 + 确认码工具 + 22 省配置包；仓库只放工具与存档，不含固件。"
+  },
+  {
+   "key": "dellzou__ZTE_F7607P_Flashing_Software_and_Tutorial",
+   "family": [
+    "zte"
+   ],
+   "models": [
+    "ZXHN F7607P（XG-PON 万兆）"
+   ],
+   "status": "reported",
+   "lang": "EXE",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "zte_factroymode.exe / ZTelnet / ztecfg 一套，通用开 T 端口令 + 刷电信版；内核固件在 Releases（kernel_CT.bin / framework_CT.bin）。"
+  },
+  {
+   "key": "Guyungy__cmcc-ont-admin-password",
+   "family": [
+    "unionman"
+   ],
+   "models": [
+    "移动智能网关 / XG-PON ONU"
+   ],
+   "status": "reported",
+   "lang": "Python",
+   "license": "MIT",
+   "entry": {
+    "cwd": "scripts",
+    "cmd": [
+     "{py}",
+     "telnet_get_admin.py"
+    ]
+   },
+   "extra": [
+    {
+     "label": "交互式跑一遍",
+     "cmd": [
+      "{py}",
+      "telnet_run.py"
+     ]
+    }
+   ],
+   "notes": "纯标准库手写 telnet 协议，读本地配置文件取 CMCCAdmin；带 SKILL.md。"
+  },
+  {
+   "key": "gxxk-dev__telecomadmin_for_HG5143F-ONU",
+   "family": [
+    "fiberhome"
+   ],
+   "models": [
+    "HG5143F（电信 V4 固件）"
+   ],
+   "status": "verified",
    "lang": "Python",
    "license": "MIT",
    "entry": {
     "cwd": ".",
     "cmd": [
      "{py}",
-     "get_super_password.py",
-     "-m",
-     "AA:BB:CC:DD:EE:FF",
-     "-p",
-     "贴纸密码"
+     "main.py"
     ]
    },
-   "notes": "只适用博通版；海思版（Hi5682）算法不同，脚本会拒跑。附避坑教程 md。"
+   "needs": "pyproject 依赖：见 pyproject.toml",
+   "notes": "针对 telnetenable.cgi 被 patch 掉的 V4 固件；作者后续拆机分析了 fh_tool。"
   },
   {
-   "key": "qinglvsuan__TEWA-Config-Decryptor",
+   "key": "Hooliby__telecomadmin",
+   "family": [
+    "other"
+   ],
+   "models": [
+    "电信（小翼管家路线）"
+   ],
+   "status": "unverified",
+   "lang": "Python",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "telecomadmin.py"
+    ]
+   },
+   "notes": "利用小翼管家接口取超管密码，依赖外部 App 接口，易随版本失效。"
+  },
+  {
+   "key": "Hut-hzf__ung220z-tool",
+   "family": [
+    "zte",
+    "fiberhome",
+    "huawei",
+    "unionman"
+   ],
+   "models": [
+    "UNG220Z",
+    "UNG953h1-S",
+    "HG6042A1",
+    "GM232",
+    "UNP720Z",
+    "ZXHN F7615UV3b",
+    "ZXHN F673AV9a",
+    "ZXHN F650",
+    "ZXHN G7611V2",
+    "GS3202",
+    "HG6543C1",
+    "UNG953H-S",
+    "DT741-csf",
+    "SG631V",
+    "SK-D740L"
+   ],
+   "status": "verified",
+   "verifiedModels": [
+    "UNG220Z"
+   ],
+   "lang": "Python",
+   "license": "MIT",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "ung220z.py"
+    ]
+   },
+   "extra": [
+    {
+     "label": "家族指纹探测",
+     "cmd": [
+      "{py}",
+      "-m",
+      "ontkit",
+      "probe",
+      "-H",
+      "192.168.1.1"
+     ]
+    },
+    {
+     "label": "中兴 webFac 工厂模式",
+     "cmd": [
+      "{py}",
+      "-m",
+      "ontkit",
+      "zte",
+      "-H",
+      "192.168.1.1",
+      "-p",
+      "8080"
+     ]
+    },
+    {
+     "label": "烽火 MAC 开 telnet",
+     "cmd": [
+      "{py}",
+      "-m",
+      "ontkit",
+      "fiberhome",
+      "-H",
+      "192.168.1.1",
+      "-m",
+      "AA:BB:CC:DD:EE:FF"
+     ]
+    }
+   ],
+   "notes": "全仓覆盖最广：家族指纹识别 + 4 引擎 + 15 个型号入口；但只有 UNG220Z 为作者真机验证，其余为社区案例或未验证。"
+  },
+  {
+   "key": "invinciberry__tewa-modem-extractor",
    "family": [
     "tewa"
    ],
    "models": [
-    "TEWA-1102G"
+    "TEWA 系列"
    ],
    "status": "reported",
    "lang": "Python",
@@ -610,14 +487,81 @@
     "cwd": ".",
     "cmd": [
      "{py}",
-     "tewa_decrypt.py",
-     "-i",
-     "db_user_cfg.xml",
-     "-o",
-     "out.xml"
+     "modem_extract.py"
     ]
    },
-   "notes": "只解配置：db_user_cfg.xml 解密成明文 XML，之后自己 grep 超密。"
+   "notes": "天翼 TEWA 系列 telecomadmin 提取；附 generate_a1.py 生成算法。"
+  },
+  {
+   "key": "js-shi__E-140W-P_TelecomAdmin",
+   "family": [
+    "alcl"
+   ],
+   "models": [
+    "E-140W-P"
+   ],
+   "status": "unverified",
+   "lang": "Rust",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "cargo",
+     "run"
+    ]
+   },
+   "needs": "Rust 工具链",
+   "notes": "Rust 源码版，无 README；与 Rel 仓配套。"
+  },
+  {
+   "key": "js-shi__E-140W-P_TelecomAdmin_Rel",
+   "family": [
+    "alcl"
+   ],
+   "models": [
+    "E-140W-P"
+   ],
+   "status": "verified",
+   "verifiedModels": [
+    "E-140W-P"
+   ],
+   "lang": "EXE",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "e_140w_p_passwd.exe"
+    ]
+   },
+   "notes": "发布仓，直接给 exe；对应源码仓见 js-shi__E-140W-P_TelecomAdmin。"
+  },
+  {
+   "key": "kenzok8__openwrt-ung220z",
+   "family": [
+    "unionman"
+   ],
+   "models": [
+    "UNG220Z（OpenWrt 侧）"
+   ],
+   "status": "reported",
+   "lang": "Lua/Python",
+   "license": "MIT",
+   "entry": null,
+   "notes": "把 ung220z 做成 LuCI 插件，在路由器上点一下取光猫凭据；vendored 上游 commit 4eb1b1f7。"
+  },
+  {
+   "key": "lazyalex616__china-telecom-ont-guide",
+   "family": [
+    "other"
+   ],
+   "models": [
+    "上海/浙江电信天翼网关"
+   ],
+   "status": "docs",
+   "lang": "Markdown/Skill",
+   "license": "MIT",
+   "entry": null,
+   "notes": "桥接维护实录 + Agent Skill：超密登录、只读盘点、TR-069、QoS、UPnP、防火墙、自动校时。skills/telecom-ont-maintenance/SKILL.md 可直接喂给 Agent。"
   },
   {
    "key": "liweisi07__ont-super-password",
@@ -658,39 +602,6 @@
    "notes": "一脚本走多品牌：华为 baseinfoset.cgi、烽火 telnetenable、九联 HSAN；先 probe 再决定路线。"
   },
   {
-   "key": "cagedbird-org__hg5143f-superpass",
-   "family": [
-    "unionman"
-   ],
-   "models": [
-    "HG5143F（宁波移动）"
-   ],
-   "status": "reported",
-   "lang": "Binary",
-   "license": "NO-LICENSE",
-   "entry": {
-    "cwd": ".",
-    "cmd": [
-     "hg5143f-superpass"
-    ]
-   },
-   "notes": "单文件可执行；Fh@+MAC 后 6 位，`load_cli factory` 在部分固件被拒时走 show 命令路径。"
-  },
-  {
-   "key": "kenzok8__openwrt-ung220z",
-   "family": [
-    "unionman"
-   ],
-   "models": [
-    "UNG220Z（OpenWrt 侧）"
-   ],
-   "status": "reported",
-   "lang": "Lua/Python",
-   "license": "MIT",
-   "entry": null,
-   "notes": "把 ung220z 做成 LuCI 插件，在路由器上点一下取光猫凭据；vendored 上游 commit 4eb1b1f7。"
-  },
-  {
    "key": "LXGMAX__telecomadmin",
    "family": [
     "zte"
@@ -705,12 +616,26 @@
    "notes": "中兴光猫进阶玩法文档：改配置表、开功能；作者标注新光猫已不适用。"
   },
   {
-   "key": "Hooliby__telecomadmin",
+   "key": "nature2608__SuperFH",
    "family": [
-    "other"
+    "fiberhome"
    ],
    "models": [
-    "电信（小翼管家路线）"
+    "烽火 HG 系列（移动/电信/联通）"
+   ],
+   "status": "reported",
+   "lang": "C#/.NET",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "179 star 的烽火一键超密工具：填光猫 MAC + 选运营商，点一下取超密。需要先在能打开光猫后台的机器上跑；issues 里有成功回执。"
+  },
+  {
+   "key": "nu11plex__TelecomAdmin",
+   "family": [
+    "zte"
+   ],
+   "models": [
+    "telecomadmin 通用"
    ],
    "status": "unverified",
    "lang": "Python",
@@ -719,10 +644,222 @@
     "cwd": ".",
     "cmd": [
      "{py}",
-     "telecomadmin.py"
+     "TAPasswd.py"
     ]
    },
-   "notes": "利用小翼管家接口取超管密码，依赖外部 App 接口，易随版本失效。"
+   "notes": "无 README 的单文件脚本，靠交互输入；当作参考实现用。"
+  },
+  {
+   "key": "nu1lkali__fhAdmin",
+   "family": [
+    "fiberhome"
+   ],
+   "models": [
+    "烽火通用"
+   ],
+   "status": "reported",
+   "lang": "Python",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "fh.py"
+    ]
+   },
+   "notes": "HTTP 激活 telnet → telnet 取管理员凭据，需 IP + MAC。"
+  },
+  {
+   "key": "PTCRY233__HG6143D1_KEY",
+   "family": [
+    "fiberhome"
+   ],
+   "models": [
+    "HG6143D1"
+   ],
+   "status": "reported",
+   "lang": "Shell",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "仓库只有 README，脚本走 releases 下载：key_detector.sh。电信烽火一键超密。"
+  },
+  {
+   "key": "qinglvsuan__TEWA-Config-Decryptor",
+   "family": [
+    "tewa"
+   ],
+   "models": [
+    "TEWA-1102G"
+   ],
+   "status": "reported",
+   "lang": "Python",
+   "license": "NO-LICENSE",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "{py}",
+     "tewa_decrypt.py",
+     "-i",
+     "db_user_cfg.xml",
+     "-o",
+     "out.xml"
+    ]
+   },
+   "notes": "只解配置：db_user_cfg.xml 解密成明文 XML，之后自己 grep 超密。"
+  },
+  {
+   "key": "QingNetwork__FuckingHuaweiHG8321R",
+   "family": [
+    "huawei"
+   ],
+   "models": [
+    "HG8321R"
+   ],
+   "status": "verified",
+   "verifiedModels": [
+    "HG8321R"
+   ],
+   "lang": "Batch/EXE",
+   "license": "CC-BY-NC-SA",
+   "entry": {
+    "cwd": "一键查询超密-必须在英文键盘下使用",
+    "cmd": [
+     "cmd",
+     "/c",
+     "一键查询超密.bat"
+    ]
+   },
+   "notes": "华为「使能」路线：含维修使能工具 V5 与固件；必须英文键盘布局，含 shell 命令手册。"
+  },
+  {
+   "key": "qiudz__zte-f7015tv3-telnet-solidify",
+   "family": [
+    "zte"
+   ],
+   "models": [
+    "ZXHN F7015TV3"
+   ],
+   "status": "verified",
+   "verifiedModels": [
+    "ZXHN F7015TV3 V4.3.0P1T1"
+   ],
+   "lang": "Python",
+   "license": "MIT",
+   "entry": {
+    "cwd": "scripts",
+    "cmd": [
+     "{py}",
+     "auto_solidify_offline.py",
+     "-H",
+     "192.168.1.1"
+    ]
+   },
+   "extra": [
+    {
+     "label": "全分区 TFTP 备份",
+     "cmd": [
+      "{py}",
+      "backup_mtd_all.py",
+      "-H",
+      "192.168.1.1"
+     ]
+    },
+    {
+     "label": "本地 TFTP 服务端",
+     "cmd": [
+      "{py}",
+      "tftp_server.py"
+     ]
+    },
+    {
+     "label": "webFac v3 工厂模式",
+     "cmd": [
+      "{py}",
+      "zte_webfac_v3.py",
+      "-H",
+      "192.168.1.1",
+      "-P",
+      "8080"
+     ]
+    }
+   ],
+   "notes": "中兴 telnet 永久固化 + 全分区备份 + sendcmd 运维手册，V4.3.0P1T1 实测。"
+  },
+  {
+   "key": "scpao5__telecom-su",
+   "family": [
+    "tewa"
+   ],
+   "models": [
+    "TEWA-709V"
+   ],
+   "status": "reported",
+   "lang": "Shell",
+   "license": "MIT",
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "bash",
+     "su.sh"
+    ]
+   },
+   "notes": "电信天邑 TEWA-709V 全自动取 telecomadmin 超密，单脚本 su.sh。"
+  },
+  {
+   "key": "wuben007__hx5-9hLite",
+   "family": [
+    "unionman"
+   ],
+   "models": [
+    "HX5-9hLite（移动）"
+   ],
+   "status": "reported",
+   "lang": "curl",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "只有 README：boaform/set_telenet_enabled_mod.cgi 开 telnet 的 curl 步骤。"
+  },
+  {
+   "key": "xiaozhuai__telecomadmin-superman",
+   "family": [
+    "alcl"
+   ],
+   "models": [
+    "E-140W-P"
+   ],
+   "status": "verified",
+   "verifiedModels": [
+    "E-140W-P"
+   ],
+   "lang": "Go",
+   "license": "NO-LICENSE",
+   "archived": true,
+   "entry": {
+    "cwd": ".",
+    "cmd": [
+     "go",
+     "run",
+     ".",
+     "-host",
+     "192.168.1.1"
+    ]
+   },
+   "needs": "Go 工具链",
+   "notes": "已归档停维护；支持表只有 E-140W-P 一个 Yes。265 star 是老项目的存量，不代表覆盖。"
+  },
+  {
+   "key": "ZIWaters__CMCC-AdminPWD",
+   "family": [
+    "unionman"
+   ],
+   "models": [
+    "移动 HG 系列（CMCCAdmin）"
+   ],
+   "status": "reported",
+   "lang": "Docs",
+   "license": "NO-LICENSE",
+   "entry": null,
+   "notes": "最短路径备忘：两条 telnet.gch URL + 默认超密 aDm8H%MdA，直接 telnet 进去取配置。"
   }
  ]
 }

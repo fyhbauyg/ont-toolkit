@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -148,9 +149,12 @@ def cmd_run(args):
     if rest and rest[0] == "--":
         rest = rest[1:]
     cmd += rest
+    env = dict(os.environ)
+    env.setdefault("PYTHONIOENCODING", "utf-8")
+    env.setdefault("PYTHONUTF8", "1")
     print(">> cd %s && %s" % (cwd, " ".join(cmd)))
     try:
-        return subprocess.call(cmd, cwd=str(cwd))
+        return subprocess.call(cmd, cwd=str(cwd), env=env)
     except FileNotFoundError as exc:
         print("启动失败:", exc)
         return 2

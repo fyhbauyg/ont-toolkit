@@ -1,11 +1,11 @@
 # ONT Toolkit — 光猫凭据自查工具总汇
 
-把散落在 GitHub 上的 27 个光猫（ONT / 天翼网关 / 智能网关）超管密码提取工具，收进同一个仓库，
+把散落在 GitHub 上的 35 个光猫（ONT / 天翼网关 / 智能网关）超管密码提取工具，收进同一个仓库，
 加一层统一入口，按型号直接跑。个人使用的合集，不是产品。
 
 - 覆盖：中兴 / 烽火 / 华为 / 九联·吉比特 / 天邑 / 诺基亚贝尔 / 创维 / 联通定制
 - 形态：`vendor/` 原样保留上游仓库（不裁剪、不改写），`tools/ont.py` 做调度，`data/index.json` 是机器可读目录
-- 更新：`bash tools/sync-upstream.sh` 一条命令把 27 个上游全部拉到最新提交
+- 更新：`bash tools/sync-upstream.sh` 一条命令把 35 个上游全部拉到最新提交
 
 ## 快速开始
 
@@ -27,18 +27,20 @@ python tools/ont.py doctor
 
 `ont.py info <key>` 会打印该工具的真实启动命令行、依赖、许可和验证状态。
 
+Windows 下也可以双击 `ont.bat`（等价 `python tools\ont.py`），或者命令行里 `ont.bat list --status verified`。
+
 ## 目录结构
 
 ```
 ont-toolkit/
 ├── README.md               # 本文
-├── NOTICE.md               # 27 个上游的版权与许可证清单（自动生成）
+├── NOTICE.md               # 35 个上游的版权与许可证清单（自动生成）
 ├── LICENSE                 # 只覆盖 tools/ 与 data/ 自有胶水代码
 ├── data/index.json         # 工具目录：家族、型号、验证状态、入口命令、备注
 ├── tools/ont.py            # 统一入口：list / info / search / run / probe / doctor / matrix
 ├── tools/sync-upstream.sh  # 拉取全部上游最新提交
 ├── _meta/                  # manifest.json（各仓 commit sha）、生成脚本
-└── vendor/                 # 27 个上游仓库，目录名 = <owner>__<repo>
+└── vendor/                 # 35 个上游仓库，目录名 = <owner>__<repo>
 ```
 
 `vendor/<owner>__<repo>` 的命名是为了避免同名仓库互相覆盖（历史上 `telecomadmin` 一名撞了三个仓），
@@ -56,33 +58,41 @@ ont-toolkit/
 <!-- MATRIX:START -->
 | KEY | 厂商家族 | 型号 | 状态 | 语言 / 许可 |
 |---|---|---|---|---|
-| [Hut-hzf__ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | zte,fiberhome,huawei,unionman | UNG220Z, UNG953h1-S, HG6042A1, GM232 等 | VERIFIED | Python / MIT |
-| [Criogaid__CMModemPasswordRetrieval](https://github.com/Criogaid/CMModemPasswordRetrieval) | fiberhome | HG6821M, HG6042A1 | VERIFIED | Python / CC-BY-NC-SA |
-| [QingNetwork__FuckingHuaweiHG8321R](https://github.com/QingNetwork/FuckingHuaweiHG8321R) | huawei | HG8321R | VERIFIED | Batch/EXE / CC-BY-NC-SA |
-| [xiaozhuai__telecomadmin-superman](https://github.com/xiaozhuai/telecomadmin-superman) | alcl | E-140W-P | VERIFIED | Go / NO-LICENSE |
-| [js-shi__E-140W-P_TelecomAdmin_Rel](https://github.com/js-shi/E-140W-P_TelecomAdmin_Rel) | alcl | E-140W-P | VERIFIED | EXE / NO-LICENSE |
-| [js-shi__E-140W-P_TelecomAdmin](https://github.com/js-shi/E-140W-P_TelecomAdmin) | alcl | E-140W-P | UNVERIFIED | Rust / NO-LICENSE |
-| [nu11plex__TelecomAdmin](https://github.com/nu11plex/TelecomAdmin) | zte | telecomadmin 通用 | UNVERIFIED | Python / NO-LICENSE |
-| [invinciberry__tewa-modem-extractor](https://github.com/invinciberry/tewa-modem-extractor) | tewa | TEWA 系列 | REPORTED | Python / NO-LICENSE |
-| [qiudz__zte-f7015tv3-telnet-solidify](https://github.com/qiudz/zte-f7015tv3-telnet-solidify) | zte | ZXHN F7015TV3 | VERIFIED | Python / MIT |
-| [PTCRY233__HG6143D1_KEY](https://github.com/PTCRY233/HG6143D1_KEY) | fiberhome | HG6143D1 | REPORTED | Shell / NO-LICENSE |
-| [gxxk-dev__telecomadmin_for_HG5143F-ONU](https://github.com/gxxk-dev/telecomadmin_for_HG5143F-ONU) | fiberhome | HG5143F（电信 V4 固件） | VERIFIED | Python / MIT |
-| [wuben007__hx5-9hLite](https://github.com/wuben007/hx5-9hLite) | unionman | HX5-9hLite（移动） | REPORTED | curl / NO-LICENSE |
-| [nu1lkali__fhAdmin](https://github.com/nu1lkali/fhAdmin) | fiberhome | 烽火通用 | REPORTED | Python / NO-LICENSE |
-| [Guyungy__cmcc-ont-admin-password](https://github.com/Guyungy/cmcc-ont-admin-password) | unionman | 移动智能网关 / XG-PON ONU | REPORTED | Python / MIT |
-| [CoiiChan__cmcc-ont-password-tool](https://github.com/CoiiChan/cmcc-ont-password-tool) | unionman | UNG133H, UNG853H, UNG153H | REPORTED | Python/C# / NO-LICENSE |
-| [Angelysss__G-140W-MD_Optical_modem_hacking](https://github.com/Angelysss/G-140W-MD_Optical_modem_hacking) | alcl | G-140W-MD（移动诺基亚贝尔） | REPORTED | Docs / NO-LICENSE |
+| [1138523867__china-telecom-ont-super-admin-password](https://github.com/1138523867/china-telecom-ont-super-admin-password) | tewa | TEWA-1100G（博通 TY968xxx） | REPORTED | Python / MIT |
 | [1660962168__ZN-H91-Super-Password](https://github.com/1660962168/ZN-H91-Super-Password) | other | ZN-H91（广西移动） | REPORTED | Python / NO-LICENSE |
+| [A11waysY0U__zte_modem_scripts](https://github.com/A11waysY0U/zte_modem_scripts) | zte | 中兴 ONU/ONT 通用 | REPORTED | Python / NO-LICENSE |
 | [AITIAN-GH__CMModemPassword-HG6543C5](https://github.com/AITIAN-GH/CMModemPassword-HG6543C5) | fiberhome | HG6543C5 | REPORTED | Python / CC-BY-NC-SA |
 | [anbola__h1s3-onu-tool](https://github.com/anbola/h1s3-onu-tool) | unionman,zte,fiberhome,huawei | 吉比特 H1s-3, H2-3, UNG220Z 系 | VERIFIED | Python / NO-LICENSE |
+| [Angelysss__G-140W-MD_Optical_modem_hacking](https://github.com/Angelysss/G-140W-MD_Optical_modem_hacking) | alcl | G-140W-MD（移动诺基亚贝尔） | REPORTED | Docs / NO-LICENSE |
 | [arronwelch__FiberHome-HG221GS-Decoder](https://github.com/arronwelch/FiberHome-HG221GS-Decoder) | fiberhome | HG221GS | REPORTED | Python / NO-LICENSE |
-| [1138523867__china-telecom-ont-super-admin-password](https://github.com/1138523867/china-telecom-ont-super-admin-password) | tewa | TEWA-1100G（博通 TY968xxx） | REPORTED | Python / MIT |
-| [qinglvsuan__TEWA-Config-Decryptor](https://github.com/qinglvsuan/TEWA-Config-Decryptor) | tewa | TEWA-1102G | REPORTED | Python / NO-LICENSE |
-| [liweisi07__ont-super-password](https://github.com/liweisi07/ont-super-password) | huawei,zte,fiberhome,unionman,alcl | HG8245, HN8145X6, 多厂商 | REPORTED | Python / NO-LICENSE |
 | [cagedbird-org__hg5143f-superpass](https://github.com/cagedbird-org/hg5143f-superpass) | unionman | HG5143F（宁波移动） | REPORTED | Binary / NO-LICENSE |
-| [kenzok8__openwrt-ung220z](https://github.com/kenzok8/openwrt-ung220z) | unionman | UNG220Z（OpenWrt 侧） | REPORTED | Lua/Python / MIT |
-| [LXGMAX__telecomadmin](https://github.com/LXGMAX/telecomadmin) | zte | 中兴（文档） | DOCS-ONLY | Docs / MIT |
+| [CoiiChan__cmcc-ont-password-tool](https://github.com/CoiiChan/cmcc-ont-password-tool) | unionman | UNG133H, UNG853H, UNG153H | REPORTED | Python/C# / NO-LICENSE |
+| [Criogaid__CMModemPasswordRetrieval](https://github.com/Criogaid/CMModemPasswordRetrieval) | fiberhome | HG6821M, HG6042A1 | VERIFIED | Python / CC-BY-NC-SA |
+| [dellzou__FH_HG6145D_Flashing_Software_and_Tutorial](https://github.com/dellzou/FH_HG6145D_Flashing_Software_and_Tutorial) | fiberhome | HG6145D, HG6145D1 | REPORTED | EXE / NO-LICENSE |
+| [dellzou__Huawei_H1s3_H2-3_Flashing_Software_and_Tutorial](https://github.com/dellzou/Huawei_H1s3_H2-3_Flashing_Software_and_Tutorial) | unionman | H1s-3, H2-3 | REPORTED | Tools/Configs / NO-LICENSE |
+| [dellzou__ZTE_F7607P_Flashing_Software_and_Tutorial](https://github.com/dellzou/ZTE_F7607P_Flashing_Software_and_Tutorial) | zte | ZXHN F7607P（XG-PON 万兆） | REPORTED | EXE / NO-LICENSE |
+| [Guyungy__cmcc-ont-admin-password](https://github.com/Guyungy/cmcc-ont-admin-password) | unionman | 移动智能网关 / XG-PON ONU | REPORTED | Python / MIT |
+| [gxxk-dev__telecomadmin_for_HG5143F-ONU](https://github.com/gxxk-dev/telecomadmin_for_HG5143F-ONU) | fiberhome | HG5143F（电信 V4 固件） | VERIFIED | Python / MIT |
 | [Hooliby__telecomadmin](https://github.com/Hooliby/telecomadmin) | other | 电信（小翼管家路线） | UNVERIFIED | Python / NO-LICENSE |
+| [Hut-hzf__ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | zte,fiberhome,huawei,unionman | UNG220Z, UNG953h1-S, HG6042A1, GM232 等 | VERIFIED | Python / MIT |
+| [invinciberry__tewa-modem-extractor](https://github.com/invinciberry/tewa-modem-extractor) | tewa | TEWA 系列 | REPORTED | Python / NO-LICENSE |
+| [js-shi__E-140W-P_TelecomAdmin](https://github.com/js-shi/E-140W-P_TelecomAdmin) | alcl | E-140W-P | UNVERIFIED | Rust / NO-LICENSE |
+| [js-shi__E-140W-P_TelecomAdmin_Rel](https://github.com/js-shi/E-140W-P_TelecomAdmin_Rel) | alcl | E-140W-P | VERIFIED | EXE / NO-LICENSE |
+| [kenzok8__openwrt-ung220z](https://github.com/kenzok8/openwrt-ung220z) | unionman | UNG220Z（OpenWrt 侧） | REPORTED | Lua/Python / MIT |
+| [lazyalex616__china-telecom-ont-guide](https://github.com/lazyalex616/china-telecom-ont-guide) | other | 上海/浙江电信天翼网关 | DOCS-ONLY | Markdown/Skill / MIT |
+| [liweisi07__ont-super-password](https://github.com/liweisi07/ont-super-password) | huawei,zte,fiberhome,unionman,alcl | HG8245, HN8145X6, 多厂商 | REPORTED | Python / NO-LICENSE |
+| [LXGMAX__telecomadmin](https://github.com/LXGMAX/telecomadmin) | zte | 中兴（文档） | DOCS-ONLY | Docs / MIT |
+| [nature2608__SuperFH](https://github.com/nature2608/SuperFH) | fiberhome | 烽火 HG 系列（移动/电信/联通） | REPORTED | C#/.NET / NO-LICENSE |
+| [nu11plex__TelecomAdmin](https://github.com/nu11plex/TelecomAdmin) | zte | telecomadmin 通用 | UNVERIFIED | Python / NO-LICENSE |
+| [nu1lkali__fhAdmin](https://github.com/nu1lkali/fhAdmin) | fiberhome | 烽火通用 | REPORTED | Python / NO-LICENSE |
+| [PTCRY233__HG6143D1_KEY](https://github.com/PTCRY233/HG6143D1_KEY) | fiberhome | HG6143D1 | REPORTED | Shell / NO-LICENSE |
+| [qinglvsuan__TEWA-Config-Decryptor](https://github.com/qinglvsuan/TEWA-Config-Decryptor) | tewa | TEWA-1102G | REPORTED | Python / NO-LICENSE |
+| [QingNetwork__FuckingHuaweiHG8321R](https://github.com/QingNetwork/FuckingHuaweiHG8321R) | huawei | HG8321R | VERIFIED | Batch/EXE / CC-BY-NC-SA |
+| [qiudz__zte-f7015tv3-telnet-solidify](https://github.com/qiudz/zte-f7015tv3-telnet-solidify) | zte | ZXHN F7015TV3 | VERIFIED | Python / MIT |
+| [scpao5__telecom-su](https://github.com/scpao5/telecom-su) | tewa | TEWA-709V | REPORTED | Shell / MIT |
+| [wuben007__hx5-9hLite](https://github.com/wuben007/hx5-9hLite) | unionman | HX5-9hLite（移动） | REPORTED | curl / NO-LICENSE |
+| [xiaozhuai__telecomadmin-superman](https://github.com/xiaozhuai/telecomadmin-superman) | alcl | E-140W-P | VERIFIED | Go / NO-LICENSE |
+| [ZIWaters__CMCC-AdminPWD](https://github.com/ZIWaters/CMCC-AdminPWD) | unionman | 移动 HG 系列（CMCCAdmin） | REPORTED | Docs / NO-LICENSE |
 <!-- MATRIX:END -->
 
 矩阵由 `python tools/ont.py matrix --write` 从 `data/index.json` 生成，改目录后跑一次即同步。
@@ -95,6 +105,7 @@ ont-toolkit/
 2. 走 `Hut-hzf__ung220z-tool`：`telnet.gch` 开 telnet → `CMCCAdmin` 登录 → `sidbg 1 DB decry /userconfig/cfg/db_user_cfg.xml`
 3. 需要 telnet 永久固化 + 全分区备份，走 `qiudz__zte-f7015tv3-telnet-solidify`（F7015TV3 实测，含 TFTP 服务端脚本）
 4. 电信统一门户在 80 端口（LuCI 外壳），原生管理口常在 8080。probe 判到 unknown 时先试 `-p 8080`
+5. 固化 telnet 用 `A11waysY0U__zte_modem_scripts`（工厂模式协议取临时凭据 → root/Zte521）或 `qiudz` 那套；F7607P 万兆机型工具在 `dellzou__ZTE_F7607P_Flashing_Software_and_Tutorial`
 
 ### 烽火 FiberHome
 
@@ -102,6 +113,7 @@ ont-toolkit/
 2. 深流程用 `Criogaid__CMModemPasswordRetrieval`：factory.conf → cfg_cmd → 工厂 CLI 三路径回退
 3. V4 固件把 `telnetenable.cgi` patch 掉的，用 `gxxk-dev__telecomadmin_for_HG5143F-ONU`
 4. HG6143D1 用 `PTCRY233__HG6143D1_KEY`（脚本在 releases 里）
+5. 想点一下就拿超密：`nature2608__SuperFH`（179★，填 MAC + 选运营商）；HG6145D/D1 用 `dellzou__FH_HG6145D_Flashing_Software_and_Tutorial`（开 telnet → 工厂模式 → 改省份）
 
 ### 华为 HG / HN
 
@@ -126,6 +138,10 @@ ont-toolkit/
 `E-140W-P`：`js-shi__E-140W-P_TelecomAdmin_Rel` 直接给 exe；`xiaozhuai__telecomadmin-superman` 已归档但 Go 源码可读。
 `G-140W-MD`：`Angelysss__G-140W-MD_Optical_modem_hacking` 是纯文档流程（拔光纤 → Reset → 默认超密 → telnet root）。
 
+### 只想要维护实录（不跑脚本）
+
+`lazyalex616__china-telecom-ont-guide`：上海/浙江电信桥接维护全过程，含只读盘点、TR-069、QoS、UPnP、防火墙、自动校时，还带了可直接喂给 Agent 的 `skills/telecom-ont-maintenance/SKILL.md`。
+
 ## 排障：按现象定位
 
 | 现象 | 大概率原因 | 下一步 |
@@ -147,7 +163,7 @@ python tools/ont.py matrix --write                        # 刷新 README 矩阵
 
 ## 许可证与再分发
 
-27 个上游的许可各不相同，NOTICE.md 有逐仓清单，要点：
+35 个上游的许可各不相同，NOTICE.md 有逐仓清单，要点：
 
 - **MIT**：ung220z-tool、qiudz、gxxk-dev、Guyungy、1138523867、kenzok8、LXGMAX —— 保留版权声明即可
 - **CC-BY-NC-SA**（禁止商用 + 相同方式共享）：Criogaid、AITIAN-GH、QingNetwork —— 商用场景要单独处理
@@ -161,4 +177,4 @@ python tools/ont.py matrix --write                        # 刷新 README 矩阵
 
 ## 致谢
 
-27 个上游作者，完整清单见 NOTICE.md。这个仓库只做了目录、调度和排障笔记，提取逻辑全部来自他们。
+35 个上游作者，完整清单见 NOTICE.md。这个仓库只做了目录、调度和排障笔记，提取逻辑全部来自他们。

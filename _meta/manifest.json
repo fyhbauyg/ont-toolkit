@@ -40,6 +40,25 @@
   "sizeKB": 12
  },
  {
+  "key": "A11waysY0U__zte_modem_scripts",
+  "owner": "A11waysY0U",
+  "repo": "zte_modem_scripts",
+  "url": "https://github.com/A11waysY0U/zte_modem_scripts",
+  "commit": "9843b279edb6",
+  "commitDate": "2026-07-21T15:19:14+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.MD",
+   "enable_permanent_telnet.py",
+   "zte_patrina_decrypt.py"
+  ],
+  "dirs": [],
+  "readme": "README.MD",
+  "readmeHead": "# ZTE 光猫工具集 针对 ZTE 光猫（ONU/ONT）的实用工具脚本。 ## 脚本说明 ### 1. `enable_permanent_telnet.py` — 一键开永久 Telnet 通过 ZTE 工厂模式握手协议，自动获取临时 Telnet 凭证，登录光猫配置 `root/Zte521` 账户并提权普通账户。 **用法：** ```bash python enable_permanent_telnet.py --host 192.168.1.1:80 --username CMCCAdmin --password aDm8H%MdA --mac 00:00:00:00:00:00",
+  "sizeKB": 18
+ },
+ {
   "key": "AITIAN-GH__CMModemPassword-HG6543C5",
   "owner": "AITIAN-GH",
   "repo": "CMModemPassword-HG6543C5",
@@ -188,6 +207,68 @@
   "readme": "README.md",
   "readmeHead": "# CMModemPasswordRetrieval 这是一个用于获取中国移动光猫超级管理员账户 `CMCCAdmin` 密码的 Windows 命令行工具。项目适用于部分 HG 系列光猫，已在 HG6821M 和 HG6042A1 上测试。 仅可在自己拥有或已获授权管理的设备上使用本工具。 感谢 [marcos1](https://github.com/Criogaid/CMModemPasswordRetrieval/pull/3) 完善了获取方式，并且已于HG6042A1上进行了测试。 **原作者：** [布束砥信](https://space.bilibili.com/52136161",
   "sizeKB": 103
+ },
+ {
+  "key": "dellzou__FH_HG6145D_Flashing_Software_and_Tutorial",
+  "owner": "dellzou",
+  "repo": "FH_HG6145D_Flashing_Software_and_Tutorial",
+  "url": "https://github.com/dellzou/FH_HG6145D_Flashing_Software_and_Tutorial",
+  "commit": "a3842cb417bd",
+  "commitDate": "2026-11-17T20:51:57+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [
+   "docs",
+   "firmware",
+   "tools"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 烽火 HG6145D / HG6145D1 工具与固件 配套文章：[烽火 HG6145D 光猫：开 Telnet、取超密与改省份](https://xiaozou123.cn/fh-hg6145d-telnet-super-password/) HG6145D 是烽火给移动、联通、电信做的定制光猫，D1 是量最大的那批。它的入口不是 exe，而是一个 GET 请求：用 MAC 拼出地址，打开 Telnet，再进工厂模式把超管密码读出来。仓库只放工具、固件和原始教程。 ## 目录 - `tools/tftpd64.exe`：TFTP 服务端，导配置用 - `tools/一键获取烽火光猫超密.",
+  "sizeKB": 1339
+ },
+ {
+  "key": "dellzou__Huawei_H1s3_H2-3_Flashing_Software_and_Tutorial",
+  "owner": "dellzou",
+  "repo": "Huawei_H1s3_H2-3_Flashing_Software_and_Tutorial",
+  "url": "https://github.com/dellzou/Huawei_H1s3_H2-3_Flashing_Software_and_Tutorial",
+  "commit": "fbcacee3484f",
+  "commitDate": "2026-11-17T20:51:35+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [
+   "configs",
+   "docs",
+   "tools"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 华为 H1s-3 / H2-3 工具、地区配置包与教程存档 配套文章：[华为 H1s-3 / H2-3 光猫：开 Telnet、改地区与 SN](https://xiaozou123.cn/huawei-h1s3-h2-3-telnet-region-sn/) 这两台是移动定制的海思平台网关，开 Telnet 的入口按固件版本分四条路：新版调试页加确认码、浏览器控制台脚本、一行网址、老版 webcmcc 接口。仓库只放工具、地区配置包和原帖存档。 ## 目录 - `tools/H2Code.exe`：算确认码，新版调试页必用 - `tools/putty.exe`：Telnet 客户端 -",
+  "sizeKB": 11578
+ },
+ {
+  "key": "dellzou__ZTE_F7607P_Flashing_Software_and_Tutorial",
+  "owner": "dellzou",
+  "repo": "ZTE_F7607P_Flashing_Software_and_Tutorial",
+  "url": "https://github.com/dellzou/ZTE_F7607P_Flashing_Software_and_Tutorial",
+  "commit": "c6e0ade06660",
+  "commitDate": "2026-11-17T20:51:48+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [
+   "common",
+   "telecom_flash_tool"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 中兴 F7607P 万兆光猫工具包 配套文章：[中兴 F7607P 开 Telnet、改码与固件升级](https://xiaozou123.cn/zte-f7607p-telnet-firmware/) F7607P 是 XG-PON 的万兆网关，工具分两块：通用的开 T 与改码，以及把联通/移动版刷成电信版的更新工具。仓库只放工具，固件与 `kernel_CT.bin`、`framework_CT.bin` 在 Releases。 ## 目录 - `telecom_flash_tool/`：中兴 7607P 电信版固件更新工具，SecureCRT 定制外壳，`Bin/` 里带 `has",
+  "sizeKB": 42346
  },
  {
   "key": "Guyungy__cmcc-ont-admin-password",
@@ -358,6 +439,31 @@
   "sizeKB": 93
  },
  {
+  "key": "lazyalex616__china-telecom-ont-guide",
+  "owner": "lazyalex616",
+  "repo": "china-telecom-ont-guide",
+  "url": "https://github.com/lazyalex616/china-telecom-ont-guide",
+  "commit": "ff579b86be6d",
+  "commitDate": "2026-11-17T21:29:59+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   ".gitattributes",
+   ".gitignore",
+   "AGENTS.md",
+   "LICENSE",
+   "README.md",
+   "THIRD_PARTY_NOTICES.md"
+  ],
+  "dirs": [
+   "assets",
+   "skills"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 上海、浙江电信光猫：开启 Telnet 和 SSH 补全Shell 让Agent帮你进光猫开Telnet和SSH再补全Shell，要先拿到光猫超密 ## 直接把仓库发给 Agent 把下面这段发给 Agent 就行，里面的 [Skill](skills/telecom-ont-maintenance/SKILL.md) 已经把步骤写好了。 ```text 先看下这个仓库的 README.md 和 skills/telecom-ont-maintenance/SKILL.md： https://github.com/lazyalex616/china-telecom-ont-guide 帮我",
+  "sizeKB": 6245
+ },
+ {
   "key": "liweisi07__ont-super-password",
   "owner": "liweisi07",
   "repo": "ont-super-password",
@@ -392,6 +498,28 @@
   "readme": "README.md",
   "readmeHead": "# 电信宽带送的光猫进阶玩法，修改配置表，开启相关功能。 ## 新光猫已经不适合本文操作。 自从上回搞定了光猫管理员权限，获得整个设备的控制权，网络世界仿佛豁然开朗， 深入了解一番，发现中兴光猫的系统还是非常有趣的，它是一个嵌入式Linux系统，文件系统/结构根据光猫运行环境定制而来， 既然这样，我们就可以用强大的命令行来控制光猫来做我们需要的事情。 上回已经讲到了如何获取root控制权，此文不再赘述。在命令开始前我们需要知道中兴光猫控制表的命令语法： ```shell sendcmd 1 DB all //列出所有表名 sendcmd 1 DB p 表名 //显示某个表的详细信息 sendc",
   "sizeKB": 47
+ },
+ {
+  "key": "nature2608__SuperFH",
+  "owner": "nature2608",
+  "repo": "SuperFH",
+  "url": "https://github.com/nature2608/SuperFH",
+  "commit": "56e4ecae95a0",
+  "commitDate": "2024-05-29T12:03:06+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   ".gitattributes",
+   ".gitignore",
+   "README.md",
+   "一键获取烽火光猫超密.sln"
+  ],
+  "dirs": [
+   "一键获取烽火光猫超密"
+  ],
+  "readme": "README.md",
+  "readmeHead": "# 一键获取烽火光猫超密 ## 获取超密前先测试能否打开光猫后台地址，否则会失败 ## 请准确填入光猫MAC地址，格式如：AA:BB:CC:DD:EE:FF ## 请准确选择运营商，里面内置了来自网友成功的方法 ### 如有问题请提issus，若可以手动获取成功请附上成功的方法 ![prtsc](https://github.com/nature2608/SuperFH/assets/32662472/123e6a74-9f35-40c1-ab61-d4c4bda3837d) ",
+  "sizeKB": 55
  },
  {
   "key": "nu11plex__TelecomAdmin",
@@ -498,8 +626,8 @@
   "owner": "qiudz",
   "repo": "zte-f7015tv3-telnet-solidify",
   "url": "https://github.com/qiudz/zte-f7015tv3-telnet-solidify",
-  "commit": "faa730f3407c",
-  "commitDate": "2026-10-30T16:04:56+08:00",
+  "commit": "",
+  "commitDate": "",
   "license": "MIT",
   "licenseFile": "LICENSE",
   "files": [
@@ -516,6 +644,25 @@
   "readme": "README.md",
   "readmeHead": "# 中兴天翼光猫 ZXHN F7015TV3 (`V4.3.0P1T1`) Telnet 永久固化教程与 `webFac v3` 一键工具 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Device](https://img.shields.io/badge/Device-ZTE%20ZXHN%20F7015TV3-0072CE)](#1-适用型号与背景) [![Protocol](https://img.shields.io/badge/Protocol-webFac%20v3",
   "sizeKB": 57
+ },
+ {
+  "key": "scpao5__telecom-su",
+  "owner": "scpao5",
+  "repo": "telecom-su",
+  "url": "https://github.com/scpao5/telecom-su",
+  "commit": "bf5a2aa1ec5e",
+  "commitDate": "2026-11-19T04:04:16+08:00",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "files": [
+   "LICENSE",
+   "README.md",
+   "su.sh"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "# 电信光猫超级管理员密码获取 中国电信天邑 **TEWA-709V** 光猫（网关）全自动 `telecomadmin` 超级管理员密码获取脚本。 <img width=\"1280\" height=\"1374\" alt=\"1000372376\" src=\"https://github.com/user-attachments/assets/8ab88361-94dd-427e-8569-4a76f02be5cd\" /> 目前对我来说可以正常使用 ## 用法 ```sh chmod +x su.sh ./su.sh ``` 运行前需已连接该光猫网络（默认网关 `192.168.1.1`）。 #",
+  "sizeKB": 41
  },
  {
   "key": "wuben007__hx5-9hLite",
@@ -557,5 +704,22 @@
   "readme": "README.md",
   "readmeHead": "# 由于某些原因，此项目已归档，且不再维护更新。 # telecomadmin-superman 获取电信光猫超级密码与配置文件，方便改桥接模式 如果你觉得有用的话，不要吝惜你的star，右上角点star是免费的哦~ ## 使用方法 直接运行即可，如果光猫地址不是`192.168.1.1`，比如是`192.168.10.1`，则添加启动参数`-host 192.168.10.1` ## 支持列表 <table> <tr> <th>品牌</th> <th>型号</th> <th>硬件版本</th> <th>软件版本</th> <th>支持</th> <th>编码</th> <th>测试</th>",
   "sizeKB": 12
+ },
+ {
+  "key": "ZIWaters__CMCC-AdminPWD",
+  "owner": "ZIWaters",
+  "repo": "CMCC-AdminPWD",
+  "url": "https://github.com/ZIWaters/CMCC-AdminPWD",
+  "commit": "93bb00e1a5e0",
+  "commitDate": "2024-05-28T21:19:02+08:00",
+  "license": "",
+  "licenseFile": "",
+  "files": [
+   "README.md"
+  ],
+  "dirs": [],
+  "readme": "README.md",
+  "readmeHead": "#1、开启telnet，在浏览器中输入： http://192.168.1.1/usr=CMCCAdmin&psw=aDm8H%25MdA&cmd=1&telnet.gch 或 http://192.168.1.1/getpage.gch?pid=1002&nextpage=tele_sec_tserver_t.gch （亲测该链接有效） #2、在cmd中使用telnet连接光猫 telnet 192.168.1.1 CMCCAdmin aDm8H%MdA #3、修改管理员超级账号为 CMCCAdmin（可自定义） sidbg 1 DB set DevAuthInfo 0 User CMCCA",
+  "sizeKB": 0
  }
 ]
