@@ -1,0 +1,1 @@
+explorer "http:/192.168.1.1/cgi-bin/telnetenable.cgi?telnetenable=1&key=无横杠全字母大写光猫MAC地址"

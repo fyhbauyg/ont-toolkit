@@ -40,6 +40,7 @@ ont-toolkit/
 ├── tools/ont.py            # 统一入口：list / info / search / run / probe / doctor / matrix
 ├── tools/sync-upstream.sh  # 拉取全部上游最新提交
 ├── _meta/                  # manifest.json（各仓 commit sha）、生成脚本
+├── 一键超密/               # 本地补充：Windows 批处理 + VBS 小工具（非上游 vendor）
 └── vendor/                 # 35 个上游仓库，目录名 = <owner>__<repo>
 ```
 
@@ -141,6 +142,12 @@ ont-toolkit/
 ### 只想要维护实录（不跑脚本）
 
 `lazyalex616__china-telecom-ont-guide`：上海/浙江电信桥接维护全过程，含只读盘点、TR-069、QoS、UPnP、防火墙、自动校时，还带了可直接喂给 Agent 的 `skills/telecom-ont-maintenance/SKILL.md`。
+
+### 本地补充：一键超密（Windows 批处理 + VBS）
+
+`一键超密/` 是本地整理的 4 个 Windows 小脚本（`查询MAC地址.bat` / `查询端口.bat` / `tel.bat` / `tel.vbs`），
+走 `telnetenable.cgi` → `admin` → `Fh@<MAC后6位>` → `load_cli factory` → `show admin_pwd` 的手动路线。
+使用前必须把 `查询端口.bat` 与 `tel.vbs` 里的占位符换成真实 MAC，步骤见 [一键超密/README.md](一键超密/README.md)。
 
 ## 排障：按现象定位
 
